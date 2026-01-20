@@ -121,9 +121,4 @@ This sends a test email using `wp_mail()`.
 - Plain text email template
 - Inline styles only
 
----
 
-## License
-
-Custom / Internal use  
-Define license before public release.
